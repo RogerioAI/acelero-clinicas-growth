@@ -33,7 +33,7 @@ export const blogPosts: BlogPost[] = [
     metaDescription: "Clínicas perdem vendas de alto valor por falha no processo, não por causa do preço. Veja como qualificar, propor e converter com método.",
     thumbnail: venderAltoValorImage,
     excerpt: "\"Não tenho condições\" quase nunca é sobre preço. É sobre qualificação, contexto da proposta e follow-up. Veja como estruturar cada etapa.",
-    date: "14 Set 2026",
+    date: "31 Ago 2026",
     readTime: "11 min",
     keywords: "como vender tratamentos de alto valor, objeção de preço clínica, proposta de tratamento clínica de saúde, ticket médio alto clínica, como aumentar conversão clínica, vender tratamento odontológico alto valor",
     content: `

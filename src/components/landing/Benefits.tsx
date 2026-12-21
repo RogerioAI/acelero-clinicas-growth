@@ -4,13 +4,13 @@ export const Benefits = () => {
   const benefits = [
     {
       icon: TrendingUp,
-      title: "Aumento de faturamento com previsibilidade",
-      description: "Processos estruturados que geram resultados consistentes mês a mês",
+      title: "Mais clareza para crescer",
+      description: "Metas e indicadores para decidir com dados, não com achismos",
     },
     {
       icon: Users,
       title: "Equipe treinada e vendendo com confiança",
-      description: "Time comercial preparado para converter mais orçamentos em vendas",
+      description: "Time comercial preparado para conduzir conversas, propostas e negociações",
     },
     {
       icon: Target,
@@ -25,16 +25,16 @@ export const Benefits = () => {
   ];
 
   return (
-    <section className="py-24 text-primary" style={{ backgroundColor: '#F6F7FA' }}>
+    <section className="py-20 text-primary bg-secondary" >
       <div className="container mx-auto px-4">
         <div className="max-w-6xl mx-auto">
           {/* Header */}
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold mb-6 text-primary">
-              O que sua clínica <span className="text-cyan-dark">ganha</span> com isso?
+              O que sua empresa <span className="text-cyan-dark">ganha</span> com isso?
             </h2>
             <p className="text-xl text-muted-foreground">
-              Resultados concretos que transformam a realidade do seu negócio
+              Uma operação organizada para aproveitar melhor cada oportunidade
             </p>
           </div>
 
@@ -45,14 +45,14 @@ export const Benefits = () => {
               return (
                 <div 
                   key={index}
-                  className="rounded-2xl p-8 border border-cyan/20 hover:border-cyan/40 transition-all duration-300 hover:shadow-lift"
-                  style={{ backgroundColor: '#13213e' }}
+                  className="bg-primary rounded-2xl p-8 border border-cyan/20 hover:border-cyan/40 transition-all duration-300 hover:shadow-lift"
+                  
                 >
                   <div className="w-14 h-14 rounded-xl bg-cyan/20 flex items-center justify-center mb-6">
                     <Icon className="w-7 h-7 text-cyan" />
                   </div>
-                  <h3 className="text-xl font-bold mb-3 text-white">{benefit.title}</h3>
-                  <p className="text-white/80 leading-relaxed">{benefit.description}</p>
+                  <h3 className="text-xl font-bold mb-3 text-primary-foreground">{benefit.title}</h3>
+                  <p className="text-primary-foreground/80 leading-relaxed">{benefit.description}</p>
                 </div>
               );
             })}

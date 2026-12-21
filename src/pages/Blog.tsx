@@ -80,7 +80,7 @@ const Blog = () => {
                 Blog <span className="text-cyan">Acelero</span>
               </h1>
               <p className="text-xl text-primary-foreground/90">
-                Insights, estratégias e conhecimento para transformar a gestão comercial da sua clínica
+                Vendas, gestão e processos comerciais. Explore nosso acervo de conteúdos, com foco em clínicas de saúde.
               </p>
             </div>
           </div>

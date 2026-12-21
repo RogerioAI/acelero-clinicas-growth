@@ -49,7 +49,7 @@ export const Testimonials = () => {
             <h2 className="text-4xl md:text-5xl font-bold mb-6 text-white">
               Mais de <span style={{ color: "#17C8D0" }}>250 clínicas</span> impactadas
             </h2>
-            <p className="text-xl text-white/70">Veja o que nossos mentorados têm a dizer sobre os resultados</p>
+            <p className="text-xl text-white/70">Nossa experiência nasceu em clínicas. Conheça resultados reais desse setor.</p>
           </div>
 
           {/* Circular Testimonials */}
@@ -78,9 +78,10 @@ export const Testimonials = () => {
             <Button
               variant="cta"
               size="xl"
+              className="max-w-full whitespace-normal h-auto min-h-14 px-6 py-4 text-base sm:text-lg"
               onClick={() => window.open('https://diagnostico.acelero.vc/', '_blank')}
             >
-              Quero resultados assim <br></br>na minha clínica
+              Quero organizar meu comercial
             </Button>
           </div>
         </div>

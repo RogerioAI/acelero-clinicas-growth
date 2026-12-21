@@ -37,7 +37,7 @@ const xml = `<?xml version="1.0" encoding="UTF-8"?>
     <title>Acelero — Blog</title>
     <link>${BASE_URL}/blog</link>
     <atom:link href="${BASE_URL}/rss.xml" rel="self" type="application/rss+xml" />
-    <description>Estratégia comercial, vendas e gestão para clínicas médicas e odontológicas.</description>
+    <description>Estratégia comercial, vendas e gestão. Acervo de artigos com foco em clínicas médicas e odontológicas.</description>
     <language>pt-BR</language>
     <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
 ${items}

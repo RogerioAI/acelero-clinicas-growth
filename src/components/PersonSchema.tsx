@@ -5,7 +5,7 @@ const personSchema = {
   "@type": "Person",
   "@id": "https://acelero.vc/#lucas-rocha",
   "name": "Lucas Rocha",
-  "jobTitle": "Mentor Comercial para Clínicas de Saúde",
+  "jobTitle": "Consultor Comercial e Mentor de Vendas",
   "url": "https://acelero.vc/sobre",
   "image": "https://acelero.vc/lucas-rocha.jpg",
   "sameAs": [
@@ -15,7 +15,9 @@ const personSchema = {
   ],
   "worksFor": { "@id": "https://acelero.vc/#organization" },
   "knowsAbout": [
+    "Estruturação comercial de micro e pequenas empresas",
     "Gestão comercial de clínicas",
+    "CRM e treinamento de vendas",
     "Método A.C.E.L.E.R.O",
     "SPIN Selling",
     "Vendas consultivas em saúde",

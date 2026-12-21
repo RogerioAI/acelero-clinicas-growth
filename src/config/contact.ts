@@ -1,7 +1,7 @@
 export const CONTACT_CONFIG = {
   whatsappNumber: "5541920048382",
   whatsappLink: "https://wa.me/5541920048382",
-  defaultMessage: "Olá! Quero saber mais sobre a mentoria A.C.E.L.E.R.O"
+  defaultMessage: "Olá! Quero saber como a Acelero pode estruturar o comercial da minha empresa"
 };
 
 // Função helper para gerar link com mensagem personalizada

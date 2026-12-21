@@ -8,13 +8,13 @@ export const Method = () => {
     {
       letter: "A",
       title: "Alinhamento Estratégico",
-      description: "Diagnóstico profundo para entender onde a clínica está e para onde precisa ir",
+      description: "Diagnóstico profundo para entender onde a empresa está e para onde precisa ir",
       icon: Target,
     },
     {
       letter: "C",
       title: "Canais de Aquisição",
-      description: "Definição dos canais que vão alimentar o crescimento da clínica com previsibilidade",
+      description: "Definição dos canais que vão alimentar o crescimento da empresa com previsibilidade",
       icon: Users2,
     },
     {
@@ -50,16 +50,16 @@ export const Method = () => {
   ];
 
   return (
-    <section className="py-24 bg-primary">
+    <section className="py-24 bg-primary overflow-hidden">
       <div className="container mx-auto px-4">
         <div className="max-w-6xl mx-auto">
           {/* Header */}
           <div className="text-center mb-16">
-            <h2 className="text-4xl md:text-5xl font-bold text-primary-foreground mb-6">
+            <h2 className="text-3xl md:text-5xl font-bold text-primary-foreground mb-6">
               <span style={{ color: "#5EEAF0" }}>7 etapas</span> para ACELERAR suas vendas
             </h2>
             <p className="text-xl text-primary-foreground/90">
-              O método A.C.E.L.E.R.O guia sua clínica do caos ao crescimento sustentável
+              O mesmo método. Um plano adaptado à realidade da sua empresa.
             </p>
           </div>
 
@@ -136,11 +136,12 @@ export const Method = () => {
             <Button
               variant="cta"
               size="xl"
+              className="max-w-full whitespace-normal h-auto min-h-14 px-6 py-4 text-base sm:text-lg"
               onClick={() =>
                 window.open('https://diagnostico.acelero.vc/', '_blank')
               }
             >
-              Quero aplicar o método <br></br> na minha clínica
+              Quero aplicar o método na minha empresa
             </Button>
           </div>
         </div>

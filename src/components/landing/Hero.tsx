@@ -39,7 +39,7 @@ export const Hero = () => {
           width={1600}
           height={900}
           loading="eager"
-          fetchPriority="high"
+          {...{ fetchpriority: "high" }}
           decoding="async"
           className={`w-full h-full object-cover object-center absolute inset-0 ${
             showVideo && imageOpacity > 0 ? "animate-cinematic-reveal" : ""
@@ -69,16 +69,17 @@ export const Hero = () => {
       {/* Content */}
       <div className="container mx-auto px-6 md:px-4 relative z-10">
         <div className="max-w-4xl mx-auto text-center">
+          <p className="text-cyan-light text-xs sm:text-sm font-semibold tracking-widest uppercase mb-5">Para micro e pequenas empresas</p>
           {/* Main Headline */}
-          <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-primary-foreground mb-5 animate-fade-in-up [animation-delay:200ms]">
-            Mentoria Comercial<br />
-            <span style={{ color: '#5EEAF0' }}>ACELERO</span>
+          <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-primary-foreground mb-5 ">
+            Estruturação Comercial<br />
+            <span className="text-cyan-light">ACELERO</span>
           </h1>
 
           {/* Subtitle */}
-          <p className="text-base sm:text-lg md:text-xl text-primary-foreground/90 mb-8 sm:mb-10 leading-relaxed animate-fade-in-up [animation-delay:400ms]">
-            Deixe de ser mais uma clínica com{" "}
-            <span style={{ color: '#5EEAF0' }} className="font-semibold">potencial disperdiçado</span> e atinja os objetivos que sempre sonhou
+          <p className="text-base sm:text-lg md:text-xl text-primary-foreground/90 mb-8 sm:mb-10 leading-relaxed ">
+            Organize processos, prepare sua equipe e venda com mais consistência.
+            Com o Método A.C.E.L.E.R.O, seu comercial deixa de depender só de você.
           </p>
 
           {/* CTA Button */}
@@ -89,23 +90,23 @@ export const Hero = () => {
               className="text-sm sm:text-base md:text-lg px-6 py-3 sm:px-8 sm:py-4 md:px-10 h-auto"
               onClick={() => window.open('https://diagnostico.acelero.vc/', '_blank')}
             >
-              Quero acelerar minhas vendas
+              Fazer diagnóstico comercial
             </Button>
           </div>
 
           {/* Stats */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6 mt-12 sm:mt-14 md:mt-16 animate-fade-in-up [animation-delay:800ms]">
             <div className="text-center">
-              <div className="text-2xl sm:text-3xl md:text-4xl font-bold mb-1.5" style={{ color: '#5EEAF0' }}>250+</div>
+              <div className="text-2xl sm:text-3xl md:text-4xl font-bold mb-1.5 text-cyan-light">250+</div>
               <div className="text-xs sm:text-sm text-primary-foreground/90">Clínicas Impactadas</div>
             </div>
             <div className="text-center">
-              <div className="text-2xl sm:text-3xl md:text-4xl font-bold mb-1.5" style={{ color: '#5EEAF0' }}>15+</div>
+              <div className="text-2xl sm:text-3xl md:text-4xl font-bold mb-1.5 text-cyan-light">15+</div>
               <div className="text-xs sm:text-sm text-primary-foreground/90">Anos de Experiência</div>
             </div>
             <div className="text-center">
-              <div className="text-2xl sm:text-3xl md:text-4xl font-bold mb-1.5" style={{ color: '#5EEAF0' }}>100%</div>
-              <div className="text-xs sm:text-sm text-primary-foreground/90">Método Validado</div>
+              <div className="text-2xl sm:text-3xl md:text-4xl font-bold mb-1.5 text-cyan-light">7</div>
+              <div className="text-xs sm:text-sm text-primary-foreground/90">Etapas do Método</div>
             </div>
           </div>
         </div>
@@ -114,7 +115,7 @@ export const Hero = () => {
       {/* Scroll Indicator */}
       <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce hidden sm:flex">
         <div className="w-6 h-10 border-2 border-primary-foreground/30 rounded-full flex items-start justify-center p-2">
-          <div className="w-1.5 h-3 rounded-full animate-pulse" style={{ backgroundColor: '#5EEAF0' }} />
+          <div className="w-1.5 h-3 rounded-full animate-pulse bg-cyan-light"  />
         </div>
       </div>
     </section>

@@ -24,5 +24,8 @@ export const SITEMAP_DOMAIN = "https://acelero.vc";
 
 export const STATIC_PAGES = [
   { path: "/", changefreq: "weekly" as const, priority: 1.0 },
+  { path: "/sobre", changefreq: "monthly" as const, priority: 0.8 },
+  { path: "/mentoria", changefreq: "monthly" as const, priority: 0.9 },
+  { path: "/clinicas", changefreq: "monthly" as const, priority: 0.8 },
   { path: "/blog", changefreq: "weekly" as const, priority: 0.8 },
 ];

@@ -16,10 +16,11 @@ const staticEntries: Entry[] = [
   { path: "/", changefreq: "weekly", priority: "1.0" },
   { path: "/sobre", changefreq: "monthly", priority: "0.8" },
   { path: "/mentoria", changefreq: "monthly", priority: "0.9" },
+  { path: "/clinicas", changefreq: "monthly", priority: "0.8" },
   { path: "/blog", changefreq: "daily", priority: "0.8" },
 ];
 
-function parseDate(d: string): string {
+function parseDate(d: string): string | undefined {
   // blog dates are like "18 Mar 2026"
   const months: Record<string, string> = {
     Jan: "01", Fev: "02", Mar: "03", Abr: "04", Mai: "05", Jun: "06",
@@ -27,7 +28,7 @@ function parseDate(d: string): string {
     Feb: "02", Apr: "04", May: "05", Aug: "08", Sep: "09", Oct: "10", Dec: "12",
   };
   const m = d.match(/(\d{1,2})\s+(\w+)\s+(\d{4})/);
-  if (!m) return new Date().toISOString().split("T")[0];
+  if (!m || !months[m[2]]) return undefined;
   const day = m[1].padStart(2, "0");
   const mon = months[m[2]] ?? "01";
   return `${m[3]}-${mon}-${day}`;

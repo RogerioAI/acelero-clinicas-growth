@@ -8,11 +8,11 @@ export const Problem = () => {
     { text: "Faturamento estagnado", icon: TrendingDown },
     { text: "Equipe comercial sem resultado", icon: Navigation },
     { text: "Baixa conversão de vendas", icon: Shuffle },
-    { text: "Não saber vender", icon: AlertTriangle },
+    { text: "Vendas dependentes do dono", icon: AlertTriangle },
   ];
 
   return (
-    <section className="py-24" style={{ backgroundColor: "#F6F7FA" }}>
+    <section className="py-20 bg-secondary" >
       <div className="container mx-auto px-4">
         <div className="max-w-4xl mx-auto text-center">
           {/* Icon */}
@@ -76,7 +76,7 @@ export const Problem = () => {
                   ease: "easeInOut",
                 }}
               >
-                <AlertTriangle className="w-10 h-10 text-white drop-shadow-lg" strokeWidth={2.5} />
+                <AlertTriangle className="w-10 h-10 text-primary-foreground drop-shadow-lg" strokeWidth={2.5} />
               </motion.div>
             </div>
           </motion.div>
@@ -88,8 +88,8 @@ export const Problem = () => {
 
           {/* Description */}
           <p className="text-xl text-muted-foreground mb-12 leading-relaxed">
-            Mesmo clínicas excelentes tecnicamente sofrem no comercial. E estes são alguns problemas que podem frear as
-            suas vendas.
+            Um bom produto ou serviço não basta quando o comercial depende de improviso.
+            Estes sinais mostram que sua empresa precisa de estrutura.
           </p>
 
           {/* Problems List */}
@@ -99,7 +99,7 @@ export const Problem = () => {
               return (
                 <div
                   key={index}
-                  className="bg-[#13213e] rounded-xl p-8 border border-cyan/20 hover:border-cyan/40 transition-all duration-300 hover:shadow-lift flex flex-col items-center justify-center gap-4"
+                  className="bg-primary rounded-xl p-8 border border-cyan/20 hover:border-cyan/40 transition-all duration-300 hover:shadow-lift flex flex-col items-center justify-center gap-4"
                   style={{
                     boxShadow:
                       "var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)",
@@ -122,7 +122,7 @@ export const Problem = () => {
             size="lg"
             onClick={() => window.open('https://diagnostico.acelero.vc/', '_blank')}
           >
-            Destrave o comercial da sua clínica
+            Destravar meu comercial
           </Button>
         </div>
       </div>

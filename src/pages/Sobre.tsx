@@ -12,8 +12,8 @@ const personSchema = {
   "@id": "https://acelero.vc/sobre#lucas-rocha",
   "name": "Lucas Gilberti Rocha",
   "alternateName": "Lucas Rocha",
-  "jobTitle": "Consultor Comercial e Mentor de Vendas para Clínicas de Saúde",
-  "description": "Fundador da Acelero.vc e criador do Método A.C.E.L.E.R.O. Especialista em estruturação comercial para clínicas médicas e odontológicas com mais de 15 anos de experiência em vendas e gestão comercial.",
+  "jobTitle": "Consultor Comercial e Mentor de Vendas",
+  "description": "Fundador da Acelero.vc e criador do Método A.C.E.L.E.R.O. Mais de 15 anos de experiência em vendas e gestão comercial, com atuação em mais de 250 clínicas. A Acelero amplia suas soluções para micro e pequenas empresas.",
   "url": "https://acelero.vc/sobre",
   "image": "https://acelero.vc/assets/lucas-rocha.jpg",
   "worksFor": { "@type": "Organization", "@id": "https://acelero.vc/#organization" },
@@ -44,27 +44,27 @@ const faqSchema = {
   "mainEntity": [
     { "@type": "Question", "name": "Quem é Lucas Rocha da Acelero?", "acceptedAnswer": { "@type": "Answer", "text": "Lucas Rocha é o fundador da Acelero.vc e criador do Método A.C.E.L.E.R.O. Consultor comercial especializado em clínicas de saúde e odontológicas, com mais de 15 anos de experiência em vendas e gestão comercial. Já ajudou mais de 250 clínicas a estruturarem sua área comercial e aumentarem o faturamento com previsibilidade." } },
     { "@type": "Question", "name": "Qual a formação de Lucas Rocha?", "acceptedAnswer": { "@type": "Answer", "text": "Lucas Rocha é formado em Relações Públicas, com MBA em Comunicação e Marketing pelo UNICURITIBA e MBA em Marketing e Varejo pela Faculdade FAEL." } },
-    { "@type": "Question", "name": "O que é o Método A.C.E.L.E.R.O?", "acceptedAnswer": { "@type": "Answer", "text": "O Método A.C.E.L.E.R.O é uma metodologia de estruturação comercial para clínicas de saúde criada por Lucas Rocha em 2025. É composto por 7 fases: Alinhamento Estratégico, Canais de Aquisição, Estrutura Comercial, Liderança Comercial, Engrenagem de Vendas, Rampagem Comercial e Ousadia para Escalar." } },
-    { "@type": "Question", "name": "Como contratar a mentoria da Acelero.vc?", "acceptedAnswer": { "@type": "Answer", "text": "O primeiro passo é agendar um diagnóstico gratuito com a equipe da Acelero em https://diagnostico.acelero.vc/ . Nessa sessão, Lucas Rocha analisa a situação comercial atual da clínica e apresenta como o Método A.C.E.L.E.R.O pode ser aplicado ao contexto específico do negócio." } },
+    { "@type": "Question", "name": "O que é o Método A.C.E.L.E.R.O?", "acceptedAnswer": { "@type": "Answer", "text": "O Método A.C.E.L.E.R.O é uma metodologia de estruturação comercial criada por Lucas Rocha em 2025. É composto por 7 fases: Alinhamento Estratégico, Canais de Aquisição, Estrutura Comercial, Liderança Comercial, Engrenagem de Vendas, Rampagem Comercial e Ousadia para Escalar." } },
+    { "@type": "Question", "name": "Como contratar a mentoria da Acelero.vc?", "acceptedAnswer": { "@type": "Answer", "text": "O primeiro passo é agendar um diagnóstico gratuito com a equipe da Acelero em https://diagnostico.acelero.vc/ . Nessa sessão, Lucas Rocha analisa a situação comercial atual da empresa e apresenta como o Método A.C.E.L.E.R.O pode ser aplicado ao contexto específico do negócio." } },
     { "@type": "Question", "name": "Qual o podcast do Lucas Rocha?", "acceptedAnswer": { "@type": "Answer", "text": "Lucas Rocha é host do podcast Clínica Sem Caos, focado em gestão, marketing, vendas e finanças para donos de clínicas médicas e odontológicas, com 40 episódios no Spotify e YouTube e convidados como Caio Carinhena, Matheus Bueno, Magnus Guérios e Rita Silva." } }
   ]
 };
 
 const specialties = [
-  { icon: BarChart3, title: "Gestão Comercial de Clínicas", description: "Estruturação completa da área comercial com processos, métricas e rotinas que geram previsibilidade de faturamento." },
-  { icon: Users, title: "Treinamento de Equipes de Vendas", description: "Capacitação de secretárias, atendentes e consultoras com scripts validados, técnicas de SPIN Selling e follow-up estruturado." },
-  { icon: Target, title: "CRM para Clínicas", description: "Implementação e configuração de CRM adaptado à realidade de clínicas de saúde, com funis de vendas e automações." },
-  { icon: Phone, title: "Captação de Pacientes", description: "Estratégias de geração de leads qualificados via Google, Instagram, indicações estruturadas e parcerias com operadoras." },
-  { icon: FileText, title: "Scripts de Atendimento", description: "Roteiros para primeiro contato, agendamento, confirmação, reagendamento e recuperação de pacientes inativos." },
-  { icon: Award, title: "Indicadores Comerciais", description: "Dashboards com taxa de conversão, ticket médio, CAC, LTV, no-show, ocupação de agenda e receita por cadeira." },
+  { icon: BarChart3, title: "Estruturação Comercial", description: "Estruturação completa da área comercial com processos, métricas e rotinas que geram previsibilidade de faturamento." },
+  { icon: Users, title: "Treinamento de Equipes de Vendas", description: "Capacitação de equipes com scripts personalizados, técnicas de SPIN Selling e follow-up estruturado." },
+  { icon: Target, title: "Estruturação de CRM", description: "Organização do CRM com funis e processos adequados à realidade de cada empresa." },
+  { icon: Phone, title: "Canais de Vendas", description: "Organização dos canais de aquisição e das rotinas de prospecção e atendimento." },
+  { icon: FileText, title: "Scripts de Atendimento", description: "Roteiros de primeiro contato, qualificação, negociação e acompanhamento de oportunidades." },
+  { icon: Award, title: "Indicadores Comerciais", description: "Análise do funil, conversão, ticket médio e desempenho para orientar decisões comerciais." },
 ];
 
 const Sobre = () => {
   return (
     <>
       <Helmet>
-        <title>Lucas Rocha: Consultor Comercial para Clínicas | Acelero.vc</title>
-        <meta name="description" content="Conheça Lucas Rocha, fundador da Acelero.vc e criador do Método A.C.E.L.E.R.O. Mais de 250 clínicas transformadas, 15 anos de experiência em vendas e gestão comercial para clínicas médicas e odontológicas." />
+        <title>Lucas Rocha | Estruturação Comercial e Método A.C.E.L.E.R.O</title>
+        <meta name="description" content="Conheça Lucas Rocha, fundador da Acelero e criador do Método A.C.E.L.E.R.O. Mais de 15 anos em vendas e experiência em mais de 250 clínicas." />
         <meta name="keywords" content="Lucas Rocha, consultor comercial clinicas, mentor vendas odontologia, Acelero.vc, Metodo ACELERO, estruturacao comercial clinicas saude" />
         <meta name="author" content="Lucas Rocha" />
         <meta name="robots" content="index, follow" />
@@ -73,13 +73,13 @@ const Sobre = () => {
         <link rel="alternate" hrefLang="x-default" href="https://acelero.vc/sobre" />
         <meta property="og:type" content="profile" />
         <meta property="og:url" content="https://acelero.vc/sobre" />
-        <meta property="og:title" content="Lucas Rocha: Consultor Comercial para Clínicas de Saúde" />
+        <meta property="og:title" content="Lucas Rocha | Consultor Comercial e Fundador da Acelero" />
         <meta property="og:description" content="Fundador da Acelero.vc e criador do Método A.C.E.L.E.R.O. Mais de 250 clínicas transformadas em 5 anos." />
         <meta property="og:image" content="https://acelero.vc/assets/lucas-rocha.jpg" />
         <meta property="og:locale" content="pt_BR" />
         <meta property="og:site_name" content="Acelero" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Lucas Rocha: Consultor Comercial para Clínicas de Saúde" />
+        <meta name="twitter:title" content="Lucas Rocha | Consultor Comercial e Fundador da Acelero" />
         <meta name="twitter:description" content="Fundador da Acelero.vc. Método A.C.E.L.E.R.O aplicado em 250+ clínicas." />
         <meta name="twitter:image" content="https://acelero.vc/assets/lucas-rocha.jpg" />
       </Helmet>
@@ -121,7 +121,7 @@ const Sobre = () => {
                     Lucas <span className="bg-gradient-to-r from-cyan to-cyan-light bg-clip-text text-transparent">Rocha</span>
                   </h1>
                   <p className="text-lg md:text-xl text-primary-foreground/80 mb-8 max-w-xl">
-                    Consultor Comercial e Mentor de Vendas para Clínicas de Saúde. Criador do Método A.C.E.L.E.R.O.
+                    Consultor Comercial e Mentor de Vendas. Criador do Método A.C.E.L.E.R.O.
                   </p>
                   <div className="flex gap-3 justify-center md:justify-start">
                     <a href="https://www.linkedin.com/in/lucasgrocha/" target="_blank" rel="noopener noreferrer" className="p-3 rounded-full border border-primary-foreground/15 bg-primary-foreground/5 hover:bg-cyan/20 hover:border-cyan/40 transition-colors" aria-label="LinkedIn de Lucas Rocha">
@@ -160,7 +160,8 @@ const Sobre = () => {
                 <div className="text-xs font-semibold uppercase tracking-[0.2em] text-cyan mb-3">Trajetória</div>
                 <h2 className="text-3xl md:text-4xl font-bold mb-10 text-foreground">Quem é Lucas Rocha</h2>
                 <div className="space-y-5 text-base md:text-lg text-muted-foreground leading-relaxed">
-                  <p>Lucas Rocha é consultor comercial especializado em clínicas de saúde e fundador da Acelero.vc. Formado em Relações Públicas, com MBA em Comunicação e Marketing (UNICURITIBA) e MBA em Marketing e Varejo (FAEL), construiu sua carreira liderando áreas comerciais de alta performance antes de se dedicar à transformação de clínicas médicas e odontológicas.</p>
+                  <p>Lucas Rocha é consultor comercial e fundador da Acelero.vc. Com mais de 15 anos de experiência em vendas e gestão, construiu sua carreira liderando áreas comerciais antes de se dedicar à transformação de clínicas médicas e odontológicas.</p>
+                  <p>Hoje, a Acelero amplia essa atuação para micro e pequenas empresas que precisam estruturar seu comercial. O Método A.C.E.L.E.R.O continua como base para conectar processos, pessoas e ferramentas. Clínicas permanecem uma especialidade da empresa.</p>
                   <p>Sua trajetória no setor começou na <span className="text-foreground font-semibold">OralGift</span>, empresa de produtos de higiene bucal patenteados em mais de 40 países, onde teve o primeiro contato profundo com o mercado odontológico. Depois, no <span className="text-foreground font-semibold">Sistema Vitto</span>, estruturou do zero uma área comercial completa: entrou numa empresa com 4 vendedores e 30 vendas/mês, e saiu com equipe de 18 profissionais. 8 SDRs inbound, 4 BDRs outbound e 6 closers, alcançando 90 a 110 vendas mensais.</p>
                   <p>Durante a pandemia, enxergou a oportunidade que mudaria sua carreira. As clínicas precisaram migrar para o digital sem qualquer preparo comercial. Lucas percebeu que todo o conhecimento acumulado em pré-vendas e agendamentos poderia virar uma metodologia específica para clínicas. Nasceu aí a <span className="text-foreground font-semibold">Acelero.vc</span>.</p>
                   <p>Depois de cinco anos e mais de 250 clínicas atendidas, sistematizou esse aprendizado no <span className="text-cyan font-semibold">Método A.C.E.L.E.R.O</span>, criado em 2025 para mapear a jornada completa de estruturação comercial em clínicas de saúde, do diagnóstico inicial até a escalabilidade do faturamento.</p>
@@ -276,7 +277,7 @@ const Sobre = () => {
                 Quer conversar com o <span className="text-cyan">Lucas</span>?
               </h2>
               <p className="text-primary-foreground/75 mb-10 max-w-2xl mx-auto text-lg">
-                Agende um diagnóstico comercial gratuito e descubra como estruturar a área comercial da sua clínica.
+                Agende um diagnóstico comercial gratuito e descubra como estruturar a área comercial da sua empresa.
               </p>
               <Button asChild variant="cta" size="xl">
                 <a href="https://diagnostico.acelero.vc/" target="_blank" rel="noopener noreferrer">

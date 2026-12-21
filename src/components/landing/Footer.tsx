@@ -11,7 +11,7 @@ export const Footer = () => {
             <div className="md:col-span-1">
               <img src={logo} alt="Acelero" className="h-20 w-auto mb-6" width={200} height={80} loading="lazy" />
               <p className="text-primary-foreground/80 text-sm leading-relaxed max-w-sm text-center">
-                Acelero.vc organiza, capacita e acelera o seu faturamento
+                Estruturação comercial para micro e pequenas empresas. Processos, pessoas e ferramentas com o Método A.C.E.L.E.R.O.
               </p>
             </div>
 

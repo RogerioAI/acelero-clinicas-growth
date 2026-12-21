@@ -39,9 +39,9 @@ export const Mentors = () => {
           {/* Header */}
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-              Mentoria com quem vive o <span className="text-primary">campo de batalha</span>
+              Estruture seu comercial com quem vive o <span className="text-primary">campo de batalha</span>
             </h2>
-            <p className="text-xl text-muted-foreground">Aprenda com quem realmente entende de vendas para clínicas.</p>
+            <p className="text-xl text-muted-foreground">Experiência em vendas, gestão e processos para acompanhar sua empresa.</p>
           </div>
 
           {/* Mentors Cards */}
@@ -88,7 +88,7 @@ export const Mentors = () => {
 
           {/* Expertise Section */}
           <div className="bg-primary text-primary-foreground rounded-2xl p-12 shadow-lift">
-            <h3 className="text-3xl md:text-4xl font-bold text-center mb-12">Por que confiar nesta mentoria?</h3>
+            <h3 className="text-3xl md:text-4xl font-bold text-center mb-12">Por que confiar na Acelero?</h3>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               {expertise.map((item, index) => {
@@ -111,7 +111,7 @@ export const Mentors = () => {
                 size="xl"
                 onClick={() => window.open('https://diagnostico.acelero.vc/', '_blank')}
               >
-                Quero conhecer<br></br> meus mentores
+                Fazer diagnóstico comercial
               </Button>
             </div>
           </div>

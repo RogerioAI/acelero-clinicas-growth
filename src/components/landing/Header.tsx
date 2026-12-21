@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Menu } from "lucide-react";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Link, useNavigate, useLocation } from "react-router-dom";
 import logo from "@/assets/logo-acelero-header.png";
 import { getWhatsAppLink } from "@/config/contact";
@@ -12,36 +12,26 @@ export const Header = () => {
 
   const navigation = [
     { name: "Início", href: "#hero", type: "scroll" },
+    { name: "Soluções", href: "#solutions", type: "scroll" },
     { name: "Método", href: "#method", type: "scroll" },
-    { name: "Benefícios", href: "#benefits", type: "scroll" },
-    { name: "Depoimentos", href: "#testimonials", type: "scroll" },
-    { name: "Mentores", href: "#mentors", type: "scroll" },
+    { name: "Clínicas", href: "/clinicas", type: "route" },
+    { name: "Sobre", href: "/sobre", type: "route" },
     { name: "Blog", href: "/blog", type: "route" },
   ];
 
-  const handleNavigation = (item: typeof navigation[0]) => {
-    if (item.type === "route") {
-      navigate(item.href);
-      setIsMenuOpen(false);
-    } else {
-      // Se estiver em outra página, navega para home primeiro
-      if (location.pathname !== "/") {
-        navigate("/");
-        // Aguarda navegação completar antes de fazer scroll
-        setTimeout(() => {
-          const element = document.querySelector(item.href);
-          if (element) {
-            element.scrollIntoView({ behavior: "smooth" });
-          }
-        }, 100);
-      } else {
-        const element = document.querySelector(item.href);
-        if (element) {
-          element.scrollIntoView({ behavior: "smooth" });
-        }
-      }
-      setIsMenuOpen(false);
+  useEffect(() => {
+    if (location.pathname === "/" && location.hash) {
+      document.getElementById(location.hash.slice(1))?.scrollIntoView({ behavior: "smooth" });
     }
+    setIsMenuOpen(false);
+  }, [location.pathname, location.hash]);
+
+  const handleNavigation = (item: typeof navigation[0]) => {
+    if (item.type === "route") navigate(item.href);
+    else if (location.pathname === "/" && location.hash === item.href) {
+      document.getElementById(item.href.slice(1))?.scrollIntoView({ behavior: "smooth" });
+    } else navigate(`/${item.href}`);
+    setIsMenuOpen(false);
   };
 
   return (
@@ -50,7 +40,7 @@ export const Header = () => {
         <div className="flex items-center justify-between h-16 md:h-20">
           {/* Logo */}
           <Link to="/" className="flex-shrink-0 relative group">
-            <div className="absolute inset-0 bg-white/10 blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+            <div className="absolute inset-0 bg-primary-foreground/10 blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
             <img 
               src={logo} 
               alt="Acelero" 
@@ -62,7 +52,7 @@ export const Header = () => {
           </Link>
 
           {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center gap-8">
+          <nav className="hidden md:flex items-center gap-5 lg:gap-7">
             {navigation.map((item) => (
               <button
                 key={item.name}
@@ -90,6 +80,8 @@ export const Header = () => {
             onClick={() => setIsMenuOpen(!isMenuOpen)}
             className="md:hidden text-primary-foreground p-2"
             aria-label="Menu"
+            aria-expanded={isMenuOpen}
+            aria-controls="mobile-navigation"
           >
             <Menu className="w-6 h-6" />
           </button>
@@ -98,7 +90,7 @@ export const Header = () => {
         {/* Mobile Navigation */}
         {isMenuOpen && (
           <div className="md:hidden py-4 border-t border-primary-foreground/10 max-h-[calc(100vh-4rem)] overflow-y-auto">
-            <nav className="flex flex-col gap-4 px-2">
+            <nav id="mobile-navigation" className="flex flex-col gap-4 px-2">
               {navigation.map((item) => (
                 <button
                   key={item.name}

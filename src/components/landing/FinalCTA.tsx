@@ -6,7 +6,7 @@ export const FinalCTA = () => {
   const features = [
     "Diagnóstico gratuito da sua operação comercial",
     "Entenda como o método A.C.E.L.E.R.O pode ajudar",
-    "Plano personalizado para sua clínica",
+    "Prioridades para sua empresa",
     "Uma conversa estratégica para enxergar novas oportunidades de crescimento",
   ];
 
@@ -27,12 +27,12 @@ export const FinalCTA = () => {
 
           {/* Headline */}
           <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
-            Quer ACELERAR as vendas da sua clínica?
+            Seu próximo passo não precisa ser sozinho.
           </h2>
 
           {/* Description */}
           <p className="text-lg sm:text-xl md:text-2xl text-primary-foreground/90 mb-12 leading-relaxed">
-            Agende uma seção exclusiva e descubra como o Método A.C.E.L.E.R.O irá transformar a sua realidade comercial
+            Comece com um diagnóstico comercial gratuito. Entenda os gargalos da sua empresa e qual solução faz sentido agora.
           </p>
 
           {/* Features List */}
@@ -52,7 +52,7 @@ export const FinalCTA = () => {
             className="text-base sm:text-lg md:text-xl px-8 py-4 sm:px-10 sm:py-5 md:px-12 h-auto touch-manipulation"
             onClick={() => window.open('https://diagnostico.acelero.vc/', '_blank')}
           >
-            SIM eu quero
+            Fazer diagnóstico comercial
           </Button>
         </div>
       </div>

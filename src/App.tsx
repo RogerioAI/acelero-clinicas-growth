@@ -12,6 +12,7 @@ import { PersonSchema } from "./components/PersonSchema";
 const Blog = lazy(() => import("./pages/Blog"));
 const BlogPost = lazy(() => import("./pages/BlogPost"));
 const Sobre = lazy(() => import("./pages/Sobre"));
+const Clinicas = lazy(() => import("./pages/Clinicas"));
 const Mentoria = lazy(() => import("./pages/Mentoria"));
 
 const queryClient = new QueryClient();
@@ -29,6 +30,7 @@ const App = () => (
             <Route path="/" element={<Index />} />
             <Route path="/sobre" element={<Sobre />} />
             <Route path="/mentoria" element={<Mentoria />} />
+            <Route path="/clinicas" element={<Clinicas />} />
             <Route path="/blog" element={<Blog />} />
             <Route path="/blog/:slug" element={<BlogPost />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}

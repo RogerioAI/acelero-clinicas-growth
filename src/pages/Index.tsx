@@ -10,7 +10,9 @@ import { Mentors } from "@/components/landing/Mentors";
 import { FinalCTA } from "@/components/landing/FinalCTA";
 import { Footer } from "@/components/landing/Footer";
 import { WhatsAppFloat } from "@/components/landing/WhatsAppFloat";
-import { FAQ } from "@/components/landing/FAQ";
+import { FAQ, faqItems } from "@/components/landing/FAQ";
+import { CommercialProjects } from "@/components/landing/CommercialProjects";
+import { Link } from "react-router-dom";
 import { JsonLd } from "@/components/JsonLd";
 
 const organizationSchema = {
@@ -21,12 +23,12 @@ const organizationSchema = {
   "alternateName": "Acelero.vc",
   "url": "https://acelero.vc",
   "logo": "https://acelero.vc/logo.png",
-  "description": "Mentoria comercial especializada para clínicas de saúde e odontológicas. Método A.C.E.L.E.R.O para estruturar área comercial e aumentar faturamento.",
+  "description": "Estruturação comercial para micro e pequenas empresas. Projetos, mentoria e acompanhamento com o Método A.C.E.L.E.R.O.",
   "foundingDate": "2025",
   "founder": {
     "@type": "Person",
     "name": "Lucas Rocha",
-    "jobTitle": "Consultor Comercial e Mentor de Vendas para Clínicas de Saúde",
+    "jobTitle": "Consultor Comercial e Mentor de Vendas",
     "url": "https://acelero.vc/sobre",
     "sameAs": [
       "https://www.instagram.com/acelero.vc/",
@@ -43,27 +45,13 @@ const organizationSchema = {
     "@type": "Country",
     "name": "Brasil"
   },
-  "knowsAbout": [
-    "Mentoria comercial para clínicas",
-    "Vendas em clínicas odontológicas",
-    "Gestão comercial de clínicas de saúde",
-    "CRM para clínicas",
-    "Treinamento de secretárias para clínicas",
-    "Captação de pacientes",
-    "Faturamento de clínicas"
-  ],
+  "knowsAbout": ["Estruturação comercial", "CRM", "Treinamento de vendas", "Scripts de vendas", "Canais de aquisição", "Gestão comercial de clínicas"],
   "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "Serviços Acelero",
+    "@type": "OfferCatalog", "name": "Soluções Acelero",
     "itemListElement": [
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Mentoria A.C.E.L.E.R.O",
-          "description": "Programa de transformação comercial de 4 a 6 meses com sessões quinzenais, diagnóstico, dashboards, scripts e templates para clínicas de saúde."
-        }
-      }
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Projetos comerciais", "description": "Projetos de CRM, LinkedIn, treinamento, apoio à contratação, scripts, canais de vendas e diagnóstico de posicionamento digital." } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Estruturação A.C.E.L.E.R.O", "description": "Organização de processos, pessoas e ferramentas com diagnóstico e método em 7 etapas." } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Acompanhamento comercial", "description": "Análise de indicadores, orientação ao gestor e ajustes de processos comerciais." } }
     ]
   },
   "contactPoint": {
@@ -78,7 +66,7 @@ const websiteSchema = {
   "@type": "WebSite",
   "name": "Acelero",
   "url": "https://acelero.vc",
-  "description": "Mentoria comercial especializada para clínicas de saúde",
+  "description": "Estruturação comercial para micro e pequenas empresas",
   "publisher": { "@id": "https://acelero.vc/#organization" }
 };
 
@@ -93,79 +81,33 @@ const breadcrumbSchema = {
 const faqSchema = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "O que é a Mentoria A.C.E.L.E.R.O?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "É um programa de transformação comercial para clínicas médicas e odontológicas com duração de 6 a 12 meses, sessões semanais, diagnóstico inicial, dashboards de indicadores, scripts de vendas e templates operacionais. O programa é dividido em 7 fases que cobrem desde alinhamento estratégico até escalabilidade do faturamento."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Para quem é a mentoria comercial da Acelero?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Para gestores e proprietários de clínicas médicas e odontológicas que querem estruturar sua área comercial, aumentar o faturamento com previsibilidade e parar de depender exclusivamente de indicações."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Quanto tempo dura a mentoria?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O programa tem duração de 6 a 12 meses com sessões semanais. São encontros divididos em 7 fases progressivas, cada uma com entregas específicas e mensuráveis."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Quem é o mentor da Acelero?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Lucas Rocha, consultor comercial com vasta experiência em gestão comercial de clínicas médicas e odontológicas. Especializado em crescimento de faturamento, treinamento de equipes comerciais e implementação de processos de vendas para clínicas."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "A mentoria funciona para clínicas de qualquer especialidade?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "O método A.C.E.L.E.R.O foi desenvolvido para clínicas médicas e odontológicas. Os princípios de gestão comercial e vendas são adaptados à realidade de cada clínica durante o diagnóstico inicial."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Quais resultados posso esperar?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Os resultados incluem estruturação completa da área comercial, implementação de CRM, scripts de atendimento, dashboards de indicadores, treinamento da equipe de secretárias e vendas, e um plano de crescimento mensurável do faturamento. Mais de 250 clínicas já passaram pelo processo de transformação."
-      }
-    }
-  ]
+  "mainEntity": faqItems.map((item) => ({
+    "@type": "Question", "name": item.question,
+    "acceptedAnswer": { "@type": "Answer", "text": item.answer }
+  }))
 };
 
 const Index = () => {
   return (
     <>
       <Helmet>
-        <title>Acelero | Mentoria Comercial para Clínicas de Saúde</title>
-        <meta name="description" content="Mentoria comercial especializada para clínicas de saúde. Método A.C.E.L.E.R.O para estruturar sua área comercial e aumentar faturamento com previsibilidade. +250 clínicas transformadas." />
+        <title>Acelero | Estruturação Comercial para Pequenas Empresas</title>
+        <meta name="description" content="Estruture o comercial da sua micro ou pequena empresa. CRM, treinamento, scripts, projetos e acompanhamento com o Método A.C.E.L.E.R.O." />
         <link rel="canonical" href="https://acelero.vc/" />
         <link rel="alternate" hrefLang="pt-BR" href="https://acelero.vc/" />
         <link rel="alternate" hrefLang="x-default" href="https://acelero.vc/" />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://acelero.vc/" />
-        <meta property="og:title" content="Acelero | Mentoria Comercial para Clínicas de Saúde" />
-        <meta property="og:description" content="Método A.C.E.L.E.R.O para estruturar sua área comercial e aumentar faturamento com previsibilidade. +250 clínicas transformadas." />
+        <meta property="og:title" content="Acelero | Estruturação Comercial para Pequenas Empresas" />
+        <meta property="og:description" content="Processos, pessoas e ferramentas para vender melhor. Conheça os projetos e a estruturação comercial A.C.E.L.E.R.O." />
         <meta property="og:image" content="https://acelero.vc/og-image-home.jpg" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
         <meta property="og:locale" content="pt_BR" />
         <meta property="og:site_name" content="Acelero" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Acelero | Mentoria Comercial para Clínicas de Saúde" />
-        <meta name="twitter:description" content="Método A.C.E.L.E.R.O para estruturar sua área comercial e aumentar faturamento com previsibilidade." />
+        <meta name="twitter:title" content="Acelero | Estruturação Comercial para Pequenas Empresas" />
+        <meta name="twitter:description" content="Estruturação comercial, CRM, treinamento e scripts para micro e pequenas empresas." />
         <meta name="twitter:image" content="https://acelero.vc/og-image-home.jpg" />
       </Helmet>
       <JsonLd data={organizationSchema} />
@@ -181,12 +123,19 @@ const Index = () => {
         </div>
         <Problem />
         <About />
-        <div id="method">
+        <CommercialProjects />
+        <div id="method" className="scroll-mt-20">
           <Method />
         </div>
         <div id="benefits">
           <Benefits />
         </div>
+        <section className="bg-primary-light text-primary-foreground py-12">
+          <div className="container mx-auto px-4 max-w-5xl flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+            <div><p className="text-cyan-light text-sm font-semibold mb-3">Nossa especialidade em saúde continua</p><h2 className="text-2xl md:text-3xl font-bold mb-3">Sua empresa é uma clínica?</h2><p className="text-primary-foreground/80 max-w-2xl">Atendimento, conversão de orçamentos e relacionamento com pacientes. Conhecemos os desafios comerciais do seu setor.</p></div>
+            <Link to="/clinicas" className="border border-primary-foreground/30 rounded-lg px-6 py-4 text-sm font-semibold shrink-0 hover:bg-primary-foreground/10">Soluções para clínicas</Link>
+          </div>
+        </section>
         <div id="testimonials">
           <Testimonials />
         </div>

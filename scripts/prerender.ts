@@ -10,10 +10,12 @@ import { blogPosts } from "../src/data/blogPosts";
 const DIST = resolve("dist");
 const PORT = 4173;
 
+const MAX_PRERENDER_PAGES = 500;
 const routes = [
   "/",
   "/sobre",
   "/mentoria",
+  "/clinicas",
   "/blog",
   ...blogPosts.map((p) => `/blog/${p.slug}`),
 ];
@@ -79,7 +81,7 @@ async function main() {
   let rendered = 0;
   try {
     browser = await puppeteer.launch({ headless: "new", args: ["--no-sandbox"] });
-    for (const route of routes) {
+    for (const route of routes.slice(0, MAX_PRERENDER_PAGES)) {
       const page = await browser.newPage();
       page.on("console", (msg) => console.log(`[browser:${route}] console.${msg.type()}:`, msg.text()));
       page.on("pageerror", (err) => console.log(`[browser:${route}] pageerror:`, err.message));
